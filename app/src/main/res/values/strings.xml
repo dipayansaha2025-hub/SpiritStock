@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">BarLedger</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_stock_in">Stock In</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_bar_staff">Bar &amp; Staff</string>
+    <string name="role_owner">Owner</string>
+    <string name="role_employee">Bartender</string>
+    <string name="action_sign_out">Sign Out</string>
+    <string name="error_unregistered_phone">Phone number not registered. Ask the shop owner to register your name and number first.</string>
+</resources>

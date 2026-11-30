@@ -1,0 +1,8 @@
+{
+  "name": "Remix BarLedger",
+  "description": "Retail and bar alcohol inventory, wholesaler intake, real-time bartender sales, and monthly profit analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
